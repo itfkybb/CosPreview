@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"郭浩"
+		]
+	},
+	"cospreview-desc": "Embed Tencent Cloud COS document previews into wiki pages",
+	"cospreview-missing-params": "CosPreview: missing required parameters (id, path, region).",
+	"cospreview-invalid-params": "CosPreview: invalid id or region.",
+	"cospreview-tracking-category": "Pages with CosPreview embeds"
+}

@@ -1,37 +1,44 @@
 {
-  "manifest_version": 2,
-  "name": "CosPreview",
-  "version": "1.0",
-  "author": [
-		"[https://guohao.asia 郭浩]",
-		"KIMI"
+	"manifest_version": 2,
+	"name": "CosPreview",
+	"version": "1.1.0",
+	"author": [
+		"[https://guohao.asia 郭浩]"
 	],
-  "url": "https://guohao.asia",
-  "description": "此扩展允许您嵌入腾讯云COS文件的预览链接。",
-  "license-name": "MIT",
-  "type": "parserhook",
-  "requires": {
-    "MediaWiki": ">= 1.35.0"
-  },
-  "MessagesDirs": {
-    "CosPreview": [
-      "i18n"
-    ]
-  },
-  "AutoloadClasses": {
-    "MediaWiki\\extensions\\CosPreview\\CosPreview": "CosPreview.php"
-  },
-  "Hooks": {
-    "ParserFirstCallInit": "MediaWiki\\extensions\\CosPreview\\CosPreview::onParserFirstCallInit"
-  },
-  "ResourceModules": {
-    "ext.CosPreview": {
-      "styles": "CosPreview.css",
-      "scripts": "CosPreview.js"
-    }
-  },
-  "ResourceFileModulePaths": {
-    "localBasePath": "extensions/CosPreview",
-    "remoteExtPath": "CosPreview"
-  }
+	"url": "https://guohao.asia",
+	"descriptionmsg": "cospreview-desc",
+	"license-name": "Apache-2.0",
+	"type": "parserhook",
+	"requires": {
+		"MediaWiki": ">= 1.35.0"
+	},
+	"MessagesDirs": {
+		"CosPreview": [
+			"i18n"
+		]
+	},
+	"AutoloadClasses": {
+		"MediaWiki\\Extension\\CosPreview\\CosPreview": "CosPreview.php"
+	},
+	"HookHandlers": {
+		"main": {
+			"class": "MediaWiki\\Extension\\CosPreview\\CosPreview",
+			"hooks": {
+				"ParserFirstCallInit": "onParserFirstCallInit"
+			}
+		}
+	},
+	"config": {
+		"CosPreviewDefaultId": {
+			"value": "",
+			"description": "Default COS bucket id / CDN identifier used when the id attribute is omitted."
+		},
+		"CosPreviewDefaultRegion": {
+			"value": "",
+			"description": "Default COS region (e.g. ap-beijing) used when the region attribute is omitted."
+		}
+	},
+	"TrackingCategories": [
+		"cospreview-tracking-category"
+	]
 }

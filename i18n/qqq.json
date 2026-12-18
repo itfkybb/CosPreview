@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"郭浩"
+		]
+	},
+	"cospreview-desc": "{{desc|Embeds Tencent Cloud COS document previews}}",
+	"cospreview-missing-params": "Error shown when required tag parameters are missing.",
+	"cospreview-invalid-params": "Error shown when id or region fails validation.",
+	"cospreview-tracking-category": "Tracking category name for pages using the cospreview tag."
+}
